@@ -1,4 +1,73 @@
 <table class="responsive" width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+  <tr>
+    <td width="40%">
+      <div class="one">
+        <img src="/images/publications/orthoslam-island-render-960.webp" alt="OrthoSLAM logo and wordmark above a wide view of the HKisland01 reconstruction, rainbow flight trajectory, and camera frustum" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto">
+      </div>
+    </td>
+    <td valign="top" width="75%">
+      <papertitle><strong><a href="https://tum-vision.github.io/OrthoSLAM/" target="_blank">OrthoSLAM: Aerial Localization and Mapping without a Surface Model</a></strong></papertitle>
+      <br>
+      <strong>Oussema Dhaouadi</strong><sup title="Equal contribution">*</sup>,
+      <a href="https://dominikmuhle.github.io/" target="_blank">Dominik Muhle</a><sup title="Equal contribution">*</sup>,
+      <a href="https://www.linkedin.com/in/nick-alexander-huebner/" target="_blank">Nick Alexander Hübner</a>,
+      <a href="https://markus-42.github.io/" target="_blank">Markus Gross</a>,
+      <a href="https://cvg.cit.tum.de/members/cremers" target="_blank">Daniel Cremers</a>
+      <br>
+      <em><strong>arXiv preprint</strong> 2026</em>
+      <br>
+      <a href="https://tum-vision.github.io/OrthoSLAM/" target="_blank">Project Page</a> |
+      <a href="https://arxiv.org/abs/2612.04261" target="_blank">Paper</a> |
+      <a href="https://github.com/tum-vision/OrthoSLAM" target="_blank">Code</a> |
+      <a href="https://tum-vision.github.io/OrthoSLAM/#video" target="_blank">Video</a> |
+      <a href="https://tum-vision.github.io/OrthoSLAM/#flight" target="_blank">Interactive Demo</a>
+      <br>
+      OrthoSLAM combines UAV video, an orthophoto, and onboard sensors to estimate georeferenced camera poses and sparse landmark heights without a digital surface model. It achieves near-meter horizontal accuracy across 36 real and synthetic flights when initialized with an approximate pose.
+      <br>
+      <small>Cover shows OrthoSLAM’s reconstruction of <a href="https://github.com/sijieaaa/UAVScenes" target="_blank">UAVScenes HKisland01</a> (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a>).</small>
+    </td>
+  </tr>
+</table>
+
+<table class="responsive" width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+  <tr>
+    <td width="40%">
+      <div class="one">
+        <img src="/images/publications/multifly-cover-960.webp" alt="MultiFly cover with a survey drone and RGB, thermal, LiDAR, and radar views of the same neighborhood" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto">
+      </div>
+    </td>
+    <td valign="top" width="75%">
+      <papertitle><strong><a href="https://markus-42.github.io/multifly/" target="_blank">MultiFly: A Real-World Multimodal Aerial Dataset with Annotation-Efficient Label Transfer and Cross-Modal Semantic Consistency</a></strong></papertitle>
+      <br>
+      <a href="https://markus-42.github.io/" target="_blank">Markus Gross</a><sup title="Equal contribution">*</sup>,
+      Andreas Greiner<sup title="Equal contribution">*</sup>,
+      Taehyoung Kim<sup title="Equal contribution">*</sup>,
+      Sivasubiramaniam Subbiah,
+      Tomaž Cotič,
+      Conrad Christoph,
+      <strong>Oussema Dhaouadi</strong>,
+      Simon Zieher,
+      Surya Vijaya Kumar,
+      Gordon Elger,
+      Henri Meeß,
+      <a href="https://olafwysocki.github.io/" target="_blank">Olaf Wysocki</a>,
+      Paul Spannaus,
+      <a href="https://cvg.cit.tum.de/members/cremers" target="_blank">Daniel Cremers</a>
+      <br>
+      <em><strong>arXiv preprint</strong> 2026</em>
+      <br>
+      <a href="https://markus-42.github.io/multifly/" target="_blank">Project Page</a> |
+      <a href="https://arxiv.org/abs/2610.10359" target="_blank">Paper</a> |
+      <a href="https://github.com/markus-42/MultiFly" target="_blank">Code &amp; Docs</a> |
+      <a href="https://huggingface.co/datasets/Fraunhofer-IVI-Ingolstadt/MultiFly" target="_blank">Dataset</a> |
+      <a href="https://markus-42.github.io/multifly/#tree" target="_blank">Video</a>
+      <br>
+      MultiFly provides 17,272 synchronized RGB, thermal, LiDAR, and radar samples across four suburban sites. It transfers labels from 115 manually annotated RGB images through shared 3D geometry to all four sensor modalities and benchmarks semantic segmentation for each.
+    </td>
+  </tr>
+</table>
+
+<table class="responsive" width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
   <td width="40%">
     <div class="one">
     <img src="/images/publications/planarcityloc-brand-daylight-960.webp" alt="PlanarCityLoc: drone matching roof and facade planes" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"> </div>
