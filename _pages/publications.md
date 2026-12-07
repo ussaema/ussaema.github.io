@@ -2,8 +2,8 @@
   <tr>
     <td width="40%">
       <div class="one">
-        <!-- OrthoSLAM reconstruction of UAVScenes HKisland01. Dataset: https://github.com/sijieaaa/UAVScenes (https://creativecommons.org/licenses/by-nc-sa/4.0/). -->
-        <img src="/images/publications/orthoslam-island-dop-960.webp" alt="OrthoSLAM logo above the HKisland01 reconstruction, with a rainbow flight trajectory and a grid aligned to the orthophoto" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto">
+        <!-- Hero image and branding from https://tum-vision.github.io/OrthoSLAM/. -->
+        <img src="/images/publications/orthoslam-hero-cover-960.webp" alt="OrthoSLAM logo and wordmark over a lakeside aerial view" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto">
       </div>
     </td>
     <td valign="top" width="75%">
