@@ -2,7 +2,8 @@
   <tr>
     <td width="40%">
       <div class="one">
-        <img src="/images/publications/orthoslam-island-render-960.webp" alt="OrthoSLAM logo and wordmark above a wide view of the HKisland01 reconstruction, rainbow flight trajectory, and camera frustum" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto">
+        <!-- OrthoSLAM reconstruction of UAVScenes HKisland01. Dataset: https://github.com/sijieaaa/UAVScenes (https://creativecommons.org/licenses/by-nc-sa/4.0/). -->
+        <img src="/images/publications/orthoslam-island-coastal-960.webp" alt="OrthoSLAM logo and wordmark above a wide view of the HKisland01 reconstruction, rainbow flight trajectory, and camera frustum" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto">
       </div>
     </td>
     <td valign="top" width="75%">
@@ -23,8 +24,6 @@
       <a href="https://tum-vision.github.io/OrthoSLAM/#flight" target="_blank">Interactive Demo</a>
       <br>
       OrthoSLAM combines UAV video, an orthophoto, and onboard sensors to estimate georeferenced camera poses and sparse landmark heights without a digital surface model. It achieves near-meter horizontal accuracy across 36 real and synthetic flights when initialized with an approximate pose.
-      <br>
-      <small>Cover shows OrthoSLAM’s reconstruction of <a href="https://github.com/sijieaaa/UAVScenes" target="_blank">UAVScenes HKisland01</a> (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a>).</small>
     </td>
   </tr>
 </table>
